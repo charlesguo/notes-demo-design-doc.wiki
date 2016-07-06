@@ -30,7 +30,15 @@ Anyone who wants to live a healthier (fitness goals), happier (emotional and int
 Within the demographic, there is a segment of users (particularly the 20-40s age group) who have the disposable income to pay for upgrades (e.g. additional habits, journalling or "coaching" functionalities) that would improve their lives and careers. 
 
 #### Experience
-[how will your users interact with this app?]
+As a normal user, I want to be able to keep track of some health- (e.g. exercise) and skills-/ knowledge- related (e.g. reading a book/ attending an online course) goals so that I can improve myself.
+
+As a power user, I want to pick up and master 5 new habits a month so that I can increase my score and boast to all my friends.
+
+#### List apps that are inspirational:
+
+###### Competing Apps
+- Momentum
+- Stride
 
 [Back to top ^](#)
 
