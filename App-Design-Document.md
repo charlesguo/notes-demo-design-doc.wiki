@@ -20,10 +20,14 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+Motive motivates you to master good habits and keeps tracks of your progress so that you can achieve your goals.
+
+Choose or create habits to master. Set the times to do them. Be reminded whenever there's one for you to complete. Record your progress after finishing each activity. See where you are on your road to excellence. 
 
 #### Audience
-[who is this app targeting?]
+Anyone who wants to live a healthier (fitness goals), happier (emotional and intellectual goals), and more financially-stable (monetary goals).
+
+Within the demographic, there is a segment of users (particularly the 20-40s age group) who have the disposable income to pay for upgrades (e.g. additional habits, journalling or "coaching" functionalities) that would improve their lives and careers. 
 
 #### Experience
 [how will your users interact with this app?]
