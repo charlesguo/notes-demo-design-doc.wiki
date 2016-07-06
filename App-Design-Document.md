@@ -39,6 +39,7 @@ As a power user, I want to pick up and master 5 new habits a month so that I can
 ###### Competing Apps
 - Momentum
 - Stride
+- Productive - http://productiveapp.io
 
 [Back to top ^](#)
 
