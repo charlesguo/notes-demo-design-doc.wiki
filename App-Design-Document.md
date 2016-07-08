@@ -65,7 +65,7 @@ Clicking on the ">" icon to the right of each habit will let the user see the hi
 ![Historical](https://www.dropbox.com/s/rxzxwwo12bt7s8h/habit%20%28calendar%29%20details.jpg?dl=0)
 
 Clicking on "Details" will bring the user to the details page for that habit
-![](https://www.dropbox.com/s/9hcjm64z5g06gy7/details.jpg?dl=0)
+[[https://www.dropbox.com/s/9hcjm64z5g06gy7/details.jpg?dl=0]]
 
 #### External services
 * [list which APIs or external services will your app use?]
