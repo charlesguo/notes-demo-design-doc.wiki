@@ -48,7 +48,24 @@ As a power user, I want to pick up and master 5 new habits a month so that I can
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Main Screen (Listing the Habits)
+
+![Main (when 1 habit is added)](https://www.dropbox.com/s/a7gytvvxvsjhalb/main.jpg?dl=0)
+
+Clicking the "+" icon in the upper-right brings the user to the "Create" page
+![Creating a Habit](https://www.dropbox.com/s/bh9hn4y0mi4o6k9/create.jpg?dl=0)
+
+If the user is at a loss as to what to name his or habit, he or she can click on suggestions to get some suggested entries:
+![Suggestions/ Tips](https://www.dropbox.com/s/3r6wk2gcsdeusnz/tips.jpg?dl=0)
+
+After creating a new habit, it will be shown in the Main Screen
+![Main (added)](https://www.dropbox.com/s/sp7l0hvc6uapu2d/main%20%28added%29.jpg?dl=0)
+
+Clicking on the ">" icon to the right of each habit will let the user see the historical data for that habit
+![Historical](https://www.dropbox.com/s/rxzxwwo12bt7s8h/habit%20%28calendar%29%20details.jpg?dl=0)
+
+Clicking on "Details" will bring the user to the details page for that habit
+https://www.dropbox.com/s/9hcjm64z5g06gy7/details.jpg?dl=0
 
 #### External services
 * [list which APIs or external services will your app use?]
